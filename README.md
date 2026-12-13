@@ -18,6 +18,10 @@ Mystery Escape Game is a simple text-based adventure game developed using Python
 4. Open the terminal.
 5. Run the following command:
 
+### Troubleshooting
+
+If the game does not start, make sure Python is installed correctly and try running the command again.
+
 ```bash
 python main.py
 ```
